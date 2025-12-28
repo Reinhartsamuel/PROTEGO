@@ -1,4 +1,4 @@
-Web3 defi Downside Shield vaults, users deposit, protect their spot assets from downsides
+Web3 defi PROTEGO vaults, users deposit, protect their spot assets from downsides
 
 very much like options market but needs no brain of an option trading firm
 

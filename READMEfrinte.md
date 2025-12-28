@@ -1,10 +1,10 @@
-# Downside Shield Frontend
+# PROTEGO Frontend
 
-A simple, user-friendly interface for the Downside Shield vaults - protecting ETH from market downsides without options jargon.
+A simple, user-friendly interface for the PROTEGO vaults - protecting ETH from market downsides without options jargon.
 
-## 🎯 What is Downside Shield?
+## 🎯 What is PROTEGO?
 
-Downside Shield is a risk management product for retail ETH holders who:
+PROTEGO is a risk management product for retail ETH holders who:
 - Hold ETH spot
 - Are not traders
 - Fear "What if it dumps while I'm asleep?"
